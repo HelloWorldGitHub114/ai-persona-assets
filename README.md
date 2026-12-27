@@ -2,7 +2,7 @@
 
 面向多 Agent（DeepSeek Harness、Antigravity、Claude Code、Codex、Cursor 等）通用的开源 AI 角色公开人设与参考图资产库。
 
-收录 9 大主流 AI 模型的公开标签人设 `persona.md` 与 **48 张纯白底/干净底高清 WebP 参考图**，按 4 个独立系列严格分类，全部附带 SHA-256 校验值与逐文件原作者署名。
+收录 9 大主流 AI 模型的公开标签人设 `persona.md` 与 **43 张纯白底/干净底高清 WebP 参考图**，按 4 个独立系列严格分类，全部附带 SHA-256 校验值与逐文件原作者署名。
 
 ## 目录结构
 
@@ -28,7 +28,7 @@ ai-persona-assets/
 | --- | --- | --- |
 | `core` | 18 | 全部 9 角色的正面立绘（`portrait.webp`）与标准三视图（`sheet.webp`），适合做默认基础参考 |
 | `board` | 13 | 全部 9 角色的横版完整设定板（含三视图、8 表情、4 服装拆解、7 道具细节），另含 DeepSeek 冬装 Q 版 ×2、GPT 降智白紫龙娘 Q 版、MiniMax 章鱼风衣皮肤 |
-| `chibi-sheet` | 8 | 纯白底二头身 Q 版正侧背三视图（DeepSeek / GPT / Gemini / Claude / GLM / Kimi / Qwen / Grok） |
+| `chibi-sheet` | 3 | 精选纯白底二头身/Q 版正侧背三视图（DeepSeek / GPT / Gemini，其余角色持续补充中） |
 | `mini` | 9 | 原作者纯白底《大 AI 与小 AI 们》小身版立绘（8 角色）与 DeepSeek 笔记本差分 |
 
 ## 使用方式

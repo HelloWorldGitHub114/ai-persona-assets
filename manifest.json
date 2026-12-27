@@ -114,22 +114,6 @@
           "sourceUrl": "https://github.com/lmy414/ai-chan-sheets"
         },
         {
-          "key": "chibi-sheet",
-          "series": "chibi-sheet",
-          "filename": "chibi-sheet.webp",
-          "path": "characters/deepseek/chibi-sheet.webp",
-          "label": "二头身 Q 版三视图",
-          "labelEn": "Chibi Turnaround",
-          "width": 1792,
-          "height": 1344,
-          "bytes": 213692,
-          "sha256": "efe507be5773f8aacd3e4b3fe6a57c7178b66bd788590be370541f82c310eb1f",
-          "default": false,
-          "credit": "不愧是刘秀敏（X @BKSLXM） · 上游 上善无形 / ZipZipPipe",
-          "license": "作者声明开放非商业二创",
-          "sourceUrl": "https://aigengtu.com/zh/meme/3969"
-        },
-        {
           "key": "mini",
           "series": "mini",
           "filename": "mini.webp",
@@ -160,6 +144,22 @@
           "credit": "上善无形（原角色） · ZipZipPipe",
           "license": "CC BY-NC-SA 4.0",
           "sourceUrl": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "key": "chibi-sheet",
+          "series": "chibi-sheet",
+          "filename": "chibi-sheet.webp",
+          "path": "characters/deepseek/chibi-sheet.webp",
+          "label": "二头身 Q 版三视图",
+          "labelEn": "Chibi Turnaround",
+          "width": 1280,
+          "height": 715,
+          "bytes": 88486,
+          "sha256": "5202199d8a98de0ab8f964eac6313346638b401880d581813caa6ee020d993a1",
+          "default": false,
+          "credit": "社区二创整理（上游原型 上善无形 / ZipZipPipe）",
+          "license": "仅限非商业个人学习参考（如涉版权请联系 24 小时内下架）",
+          "sourceUrl": "https://xn--pssy23gqgbz2d718b.com/works/deepseek202611140007.html"
         }
       ]
     },
@@ -234,22 +234,6 @@
           "sourceUrl": "https://github.com/lmy414/ai-chan-sheets"
         },
         {
-          "key": "chibi-sheet",
-          "series": "chibi-sheet",
-          "filename": "chibi-sheet.webp",
-          "path": "characters/gpt/chibi-sheet.webp",
-          "label": "二头身 Q 版三视图（清醒眼）",
-          "labelEn": "Chibi Turnaround",
-          "width": 2560,
-          "height": 1440,
-          "bytes": 284306,
-          "sha256": "eda085b897637f0dbc19339c83f0fa2979dbe18692adf99117fcadf7488ac527",
-          "default": false,
-          "credit": "社区二创整理（上游角色设计 ZipZipPipe）",
-          "license": "仅限非商业个人学习参考（如涉版权请联系 24 小时内下架）",
-          "sourceUrl": "https://aigengtu.com/zh/meme/4028"
-        },
-        {
           "key": "mini",
           "series": "mini",
           "filename": "mini.webp",
@@ -264,6 +248,22 @@
           "credit": "ZipZipPipe（《大 AI 与小 AI 们》）",
           "license": "作者开放分享再创作（非商业）",
           "sourceUrl": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+        },
+        {
+          "key": "chibi-sheet",
+          "series": "chibi-sheet",
+          "filename": "chibi-sheet.webp",
+          "path": "characters/gpt/chibi-sheet.webp",
+          "label": "二头身 Q 版三视图",
+          "labelEn": "Chibi Turnaround",
+          "width": 2560,
+          "height": 1440,
+          "bytes": 284306,
+          "sha256": "eda085b897637f0dbc19339c83f0fa2979dbe18692adf99117fcadf7488ac527",
+          "default": false,
+          "credit": "社区二创整理（上游角色设计 ZipZipPipe）",
+          "license": "仅限非商业个人学习参考（如涉版权请联系 24 小时内下架）",
+          "sourceUrl": "https://aigengtu.com/zh/meme/4028"
         }
       ]
     },
@@ -322,22 +322,6 @@
           "sourceUrl": "https://github.com/lmy414/ai-chan-sheets"
         },
         {
-          "key": "chibi-sheet",
-          "series": "chibi-sheet",
-          "filename": "chibi-sheet.webp",
-          "path": "characters/gemini/chibi-sheet.webp",
-          "label": "二头身 Q 版三视图",
-          "labelEn": "Chibi Turnaround",
-          "width": 1792,
-          "height": 1344,
-          "bytes": 274314,
-          "sha256": "a9f919ced061f8d3836d2ac811953d1a874b5e399d78466c9ad13a2c1a917d33",
-          "default": false,
-          "credit": "不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe",
-          "license": "作者声明开放非商业二创",
-          "sourceUrl": "https://aigengtu.com/zh/meme/4026"
-        },
-        {
           "key": "mini",
           "series": "mini",
           "filename": "mini.webp",
@@ -352,6 +336,22 @@
           "credit": "ZipZipPipe（《大 AI 与小 AI 们》）",
           "license": "作者开放分享再创作（非商业）",
           "sourceUrl": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+        },
+        {
+          "key": "chibi-sheet",
+          "series": "chibi-sheet",
+          "filename": "chibi-sheet.webp",
+          "path": "characters/gemini/chibi-sheet.webp",
+          "label": "Q 版三视图",
+          "labelEn": "Chibi Turnaround",
+          "width": 1280,
+          "height": 720,
+          "bytes": 171064,
+          "sha256": "b3224d8f2234e26c8a6d55a635f1ccaf09e786a97ce8437b52708ee9ef8a5384",
+          "default": false,
+          "credit": "社区二创整理（上游角色设计 ZipZipPipe）",
+          "license": "仅限非商业个人学习参考（如涉版权请联系 24 小时内下架）",
+          "sourceUrl": "https://xn--pssy23gqgbz2d718b.com/works/gemini202611130005.html"
         }
       ]
     },
@@ -408,22 +408,6 @@
           "credit": "lmy414（设定板补全） · ZipZipPipe（原立绘）",
           "license": "CC BY-NC-SA 4.0",
           "sourceUrl": "https://github.com/lmy414/ai-chan-sheets"
-        },
-        {
-          "key": "chibi-sheet",
-          "series": "chibi-sheet",
-          "filename": "chibi-sheet.webp",
-          "path": "characters/claude/chibi-sheet.webp",
-          "label": "二头身 Q 版三视图",
-          "labelEn": "Chibi Turnaround",
-          "width": 1792,
-          "height": 1344,
-          "bytes": 300330,
-          "sha256": "2e2d0c90984e9bcafdf626ea1f5e5918d72d99bfc2b346688fb2b9380d05e3ee",
-          "default": false,
-          "credit": "不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe",
-          "license": "作者声明开放非商业二创",
-          "sourceUrl": "https://aigengtu.com/zh/meme/4027"
         },
         {
           "key": "mini",
@@ -498,22 +482,6 @@
           "sourceUrl": "https://github.com/lmy414/ai-chan-sheets"
         },
         {
-          "key": "chibi-sheet",
-          "series": "chibi-sheet",
-          "filename": "chibi-sheet.webp",
-          "path": "characters/glm/chibi-sheet.webp",
-          "label": "二头身 Q 版三视图",
-          "labelEn": "Chibi Turnaround",
-          "width": 1792,
-          "height": 1344,
-          "bytes": 230208,
-          "sha256": "c03e609e5eb23ca510b64443656a3508bce7f33119c1347cf62d5acdfaf2c7eb",
-          "default": false,
-          "credit": "不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe",
-          "license": "作者声明开放非商业二创",
-          "sourceUrl": "https://aigengtu.com/zh/meme/3973"
-        },
-        {
           "key": "mini",
           "series": "mini",
           "filename": "mini.webp",
@@ -586,22 +554,6 @@
           "sourceUrl": "https://github.com/lmy414/ai-chan-sheets"
         },
         {
-          "key": "chibi-sheet",
-          "series": "chibi-sheet",
-          "filename": "chibi-sheet.webp",
-          "path": "characters/kimi/chibi-sheet.webp",
-          "label": "二头身 Q 版三视图",
-          "labelEn": "Chibi Turnaround",
-          "width": 1792,
-          "height": 1344,
-          "bytes": 266400,
-          "sha256": "dd12ce5ef6e2e5cf97c3e70b52560625446eb082e6fdc629ee9228997c3babe1",
-          "default": false,
-          "credit": "不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe",
-          "license": "作者声明开放非商业二创",
-          "sourceUrl": "https://aigengtu.com/zh/meme/3972"
-        },
-        {
           "key": "mini",
           "series": "mini",
           "filename": "mini.webp",
@@ -672,22 +624,6 @@
           "credit": "lmy414（设定板补全） · ZipZipPipe（原立绘）",
           "license": "CC BY-NC-SA 4.0",
           "sourceUrl": "https://github.com/lmy414/ai-chan-sheets"
-        },
-        {
-          "key": "chibi-sheet",
-          "series": "chibi-sheet",
-          "filename": "chibi-sheet.webp",
-          "path": "characters/qwen/chibi-sheet.webp",
-          "label": "二头身 Q 版三视图",
-          "labelEn": "Chibi Turnaround",
-          "width": 1792,
-          "height": 1344,
-          "bytes": 251972,
-          "sha256": "c3233ea2ebbd241ca073399b293ba4f1861a1b27a869ed7c9156d9ef752f516c",
-          "default": false,
-          "credit": "不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe",
-          "license": "作者声明开放非商业二创",
-          "sourceUrl": "https://aigengtu.com/zh/meme/3971"
         },
         {
           "key": "mini",
@@ -832,22 +768,6 @@
           "credit": "lmy414（设定板补全） · ZipZipPipe（原立绘）",
           "license": "CC BY-NC-SA 4.0",
           "sourceUrl": "https://github.com/lmy414/ai-chan-sheets"
-        },
-        {
-          "key": "chibi-sheet",
-          "series": "chibi-sheet",
-          "filename": "chibi-sheet.webp",
-          "path": "characters/grok/chibi-sheet.webp",
-          "label": "二头身 Q 版三视图",
-          "labelEn": "Chibi Turnaround",
-          "width": 1792,
-          "height": 1344,
-          "bytes": 243766,
-          "sha256": "657b0095c811df102db41c9629d139d4a0bfdd4235648b7a93f07cdaa3e26284",
-          "default": false,
-          "credit": "不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe",
-          "license": "作者声明开放非商业二创",
-          "sourceUrl": "https://aigengtu.com/zh/meme/3970"
         },
         {
           "key": "mini",

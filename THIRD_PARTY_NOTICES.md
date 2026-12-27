@@ -12,9 +12,9 @@
 | `board.webp` | `board` | 4200×2875 | lmy414（设定板补全） · 上善无形（原角色） · ZipZipPipe（女仆二设） | CC BY-NC-SA 4.0 | [链接](https://github.com/lmy414/ai-chan-sheets) |
 | `board-winter-chibi-1.webp` | `board` | 4200×2531 | lmy414（设定板补全） · 上善无形 / ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://github.com/lmy414/ai-chan-sheets) |
 | `board-winter-chibi-2.webp` | `board` | 4200×2607 | lmy414（设定板补全） · 上善无形 / ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://github.com/lmy414/ai-chan-sheets) |
-| `chibi-sheet.webp` | `chibi-sheet` | 1792×1344 | 不愧是刘秀敏（X @BKSLXM） · 上游 上善无形 / ZipZipPipe | 作者声明开放非商业二创 | [链接](https://aigengtu.com/zh/meme/3969) |
 | `mini.webp` | `mini` | 720×1280 | 上善无形（原角色） · ZipZipPipe（《大 AI 与小 AI 们》） | CC BY-NC-SA 4.0 | [链接](https://www.bilibili.com/video/BV1tE9XBbErS/) |
 | `variant-notebook.webp` | `mini` | 1536×2752 | 上善无形（原角色） · ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
+| `chibi-sheet.webp` | `chibi-sheet` | 1280×715 | 社区二创整理（上游原型 上善无形 / ZipZipPipe） | 仅限非商业个人学习参考（如涉版权请联系 24 小时内下架） | [链接](https://xn--pssy23gqgbz2d718b.com/works/deepseek202611140007.html) |
 
 ## GPT (`characters/gpt/`)
 
@@ -24,8 +24,8 @@
 | `sheet.webp` | `core` | 1536×1024 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `board.webp` | `board` | 4200×2380 | lmy414（设定板补全） · ZipZipPipe（原立绘） | CC BY-NC-SA 4.0 | [链接](https://github.com/lmy414/ai-chan-sheets) |
 | `board-derp-chibi.webp` | `board` | 4200×2793 | lmy414（设定板补全） · 社区原型 / ZipZipPipe | CC BY-NC-SA 4.0（非商业二创整理） | [链接](https://github.com/lmy414/ai-chan-sheets) |
-| `chibi-sheet.webp` | `chibi-sheet` | 2560×1440 | 社区二创整理（上游角色设计 ZipZipPipe） | 仅限非商业个人学习参考（如涉版权请联系 24 小时内下架） | [链接](https://aigengtu.com/zh/meme/4028) |
 | `mini.webp` | `mini` | 720×1280 | ZipZipPipe（《大 AI 与小 AI 们》） | 作者开放分享再创作（非商业） | [链接](https://www.bilibili.com/video/BV1tE9XBbErS/) |
+| `chibi-sheet.webp` | `chibi-sheet` | 2560×1440 | 社区二创整理（上游角色设计 ZipZipPipe） | 仅限非商业个人学习参考（如涉版权请联系 24 小时内下架） | [链接](https://aigengtu.com/zh/meme/4028) |
 
 ## Gemini (`characters/gemini/`)
 
@@ -34,8 +34,8 @@
 | `portrait.webp` | `core` | 893×1600 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `sheet.webp` | `core` | 1536×1024 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `board.webp` | `board` | 4200×1989 | lmy414（设定板补全） · ZipZipPipe（原立绘） | CC BY-NC-SA 4.0 | [链接](https://github.com/lmy414/ai-chan-sheets) |
-| `chibi-sheet.webp` | `chibi-sheet` | 1792×1344 | 不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe | 作者声明开放非商业二创 | [链接](https://aigengtu.com/zh/meme/4026) |
 | `mini.webp` | `mini` | 720×1280 | ZipZipPipe（《大 AI 与小 AI 们》） | 作者开放分享再创作（非商业） | [链接](https://www.bilibili.com/video/BV1tE9XBbErS/) |
+| `chibi-sheet.webp` | `chibi-sheet` | 1280×720 | 社区二创整理（上游角色设计 ZipZipPipe） | 仅限非商业个人学习参考（如涉版权请联系 24 小时内下架） | [链接](https://xn--pssy23gqgbz2d718b.com/works/gemini202611130005.html) |
 
 ## Claude (`characters/claude/`)
 
@@ -44,7 +44,6 @@
 | `portrait.webp` | `core` | 893×1600 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `sheet.webp` | `core` | 1536×1024 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `board.webp` | `board` | 4200×3051 | lmy414（设定板补全） · ZipZipPipe（原立绘） | CC BY-NC-SA 4.0 | [链接](https://github.com/lmy414/ai-chan-sheets) |
-| `chibi-sheet.webp` | `chibi-sheet` | 1792×1344 | 不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe | 作者声明开放非商业二创 | [链接](https://aigengtu.com/zh/meme/4027) |
 | `mini.webp` | `mini` | 720×1280 | ZipZipPipe（《大 AI 与小 AI 们》） | 作者开放分享再创作（非商业） | [链接](https://www.bilibili.com/video/BV1tE9XBbErS/) |
 
 ## GLM (`characters/glm/`)
@@ -54,7 +53,6 @@
 | `portrait.webp` | `core` | 900×1600 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `sheet.webp` | `core` | 1536×1024 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `board.webp` | `board` | 4200×2379 | lmy414（设定板补全） · ZipZipPipe（原立绘） | CC BY-NC-SA 4.0 | [链接](https://github.com/lmy414/ai-chan-sheets) |
-| `chibi-sheet.webp` | `chibi-sheet` | 1792×1344 | 不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe | 作者声明开放非商业二创 | [链接](https://aigengtu.com/zh/meme/3973) |
 | `mini.webp` | `mini` | 720×1280 | ZipZipPipe（《大 AI 与小 AI 们》） | 作者开放分享再创作（非商业） | [链接](https://www.bilibili.com/video/BV1tE9XBbErS/) |
 
 ## Kimi (`characters/kimi/`)
@@ -64,7 +62,6 @@
 | `portrait.webp` | `core` | 900×1600 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `sheet.webp` | `core` | 1536×1024 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `board.webp` | `board` | 4200×2168 | lmy414（设定板补全） · ZipZipPipe（原立绘） | CC BY-NC-SA 4.0 | [链接](https://github.com/lmy414/ai-chan-sheets) |
-| `chibi-sheet.webp` | `chibi-sheet` | 1792×1344 | 不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe | 作者声明开放非商业二创 | [链接](https://aigengtu.com/zh/meme/3972) |
 | `mini.webp` | `mini` | 720×1280 | ZipZipPipe（《大 AI 与小 AI 们》） | 作者开放分享再创作（非商业） | [链接](https://www.bilibili.com/video/BV1tE9XBbErS/) |
 
 ## Qwen (`characters/qwen/`)
@@ -74,7 +71,6 @@
 | `portrait.webp` | `core` | 893×1600 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `sheet.webp` | `core` | 1536×1024 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `board.webp` | `board` | 4200×2150 | lmy414（设定板补全） · ZipZipPipe（原立绘） | CC BY-NC-SA 4.0 | [链接](https://github.com/lmy414/ai-chan-sheets) |
-| `chibi-sheet.webp` | `chibi-sheet` | 1792×1344 | 不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe | 作者声明开放非商业二创 | [链接](https://aigengtu.com/zh/meme/3971) |
 | `mini.webp` | `mini` | 720×1280 | ZipZipPipe（《大 AI 与小 AI 们》） | 作者开放分享再创作（非商业） | [链接](https://www.bilibili.com/video/BV1tE9XBbErS/) |
 
 ## MiniMax (`characters/minimax/`)
@@ -93,6 +89,5 @@
 | `portrait.webp` | `core` | 893×1600 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `sheet.webp` | `core` | 1536×1024 | ZipZipPipe | CC BY-NC-SA 4.0 | [链接](https://www.pixiv.net/artworks/148186519) |
 | `board.webp` | `board` | 4200×2285 | lmy414（设定板补全） · ZipZipPipe（原立绘） | CC BY-NC-SA 4.0 | [链接](https://github.com/lmy414/ai-chan-sheets) |
-| `chibi-sheet.webp` | `chibi-sheet` | 1792×1344 | 不愧是刘秀敏（X @BKSLXM） · 上游 ZipZipPipe | 作者声明开放非商业二创 | [链接](https://aigengtu.com/zh/meme/3970) |
 | `mini.webp` | `mini` | 720×1280 | ZipZipPipe（《大 AI 与小 AI 们》） | 作者开放分享再创作（非商业） | [链接](https://www.bilibili.com/video/BV1tE9XBbErS/) |
 
